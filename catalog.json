@@ -1,0 +1,266 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-05",
+  "parts": [
+    {
+      "id": "5600gt",
+      "type": "CPU",
+      "name": "AMD Ryzen 5 5600GT 멀티팩",
+      "info": "AM4 · 6코어 12스레드 · Radeon 내장 그래픽",
+      "code": 60167690,
+      "price": 228600,
+      "socket": "AM4",
+      "cpuScore": 10500,
+      "stock": true,
+      "igpu": 3,
+      "approxCpu": true
+    },
+    {
+      "id": "7600",
+      "type": "CPU",
+      "name": "AMD Ryzen 5 7600 멀티팩",
+      "info": "AM5 · 6코어 12스레드",
+      "code": 18718496,
+      "price": 277070,
+      "socket": "AM5",
+      "cpuScore": 14387,
+      "stock": true,
+      "igpu": 2
+    },
+    {
+      "id": "9700x",
+      "type": "CPU",
+      "name": "AMD Ryzen 7 9700X 멀티팩",
+      "info": "AM5 · 8코어 16스레드",
+      "code": 62794082,
+      "price": 318760,
+      "socket": "AM5",
+      "cpuScore": 21436,
+      "igpu": 2
+    },
+    {
+      "id": "9800x3d",
+      "type": "CPU",
+      "name": "AMD Ryzen 7 9800X3D 멀티팩",
+      "info": "AM5 · 8코어 16스레드 · 3D V-Cache",
+      "code": 70531547,
+      "price": 530990,
+      "socket": "AM5",
+      "cpuScore": 23334,
+      "igpu": 2
+    },
+    {
+      "id": "a520",
+      "type": "메인보드",
+      "name": "MSI A520M-A PRO",
+      "info": "AM4 · DDR4 · M-ATX · NVMe PCIe 3.0",
+      "code": 12067598,
+      "price": 67760,
+      "socket": "AM4",
+      "ddr": 4,
+      "form": "mATX",
+      "slots": 2
+    },
+    {
+      "id": "b650",
+      "type": "메인보드",
+      "name": "ASRock B650M-HDV/M.2 에즈윈",
+      "info": "AM5 · DDR5 · M-ATX · NVMe PCIe 5.0",
+      "code": 19536692,
+      "price": 182750,
+      "socket": "AM5",
+      "ddr": 5,
+      "form": "mATX",
+      "slots": 2
+    },
+    {
+      "id": "d4",
+      "type": "메모리",
+      "name": "삼성 DDR4-3200 8GB",
+      "info": "DDR4 · 2개 · 총 16GB",
+      "code": 11541857,
+      "price": 80260,
+      "ddr": 4,
+      "qty": 2,
+      "gb": 16
+    },
+    {
+      "id": "d5",
+      "type": "메모리",
+      "name": "삼성 DDR5-5600 8GB",
+      "info": "DDR5 · 2개 · 총 16GB",
+      "code": 18911771,
+      "price": 183970,
+      "ddr": 5,
+      "qty": 2,
+      "gb": 16
+    },
+    {
+      "id": "d5big",
+      "type": "메모리",
+      "name": "삼성 DDR5-5600 16GB",
+      "info": "DDR5 · 2개 · 총 32GB",
+      "code": 18911780,
+      "price": 357990,
+      "ddr": 5,
+      "qty": 2,
+      "gb": 32
+    },
+    {
+      "id": "5060",
+      "type": "그래픽카드",
+      "name": "GIGABYTE RTX 5060 WINDFORCE OC 8GB 제이씨현",
+      "info": "8GB GDDR7 · PCIe 8핀",
+      "code": 90892970,
+      "price": 694000,
+      "fps": 41.2,
+      "vram": 8,
+      "minW": 550,
+      "mm": 199,
+      "plug": "8pin"
+    },
+    {
+      "id": "5070",
+      "type": "그래픽카드",
+      "name": "GIGABYTE RTX 5070 WINDFORCE OC SFF 12GB 피씨디렉트",
+      "info": "12GB GDDR7 · 12V-2x6",
+      "code": 77312477,
+      "price": 1379610,
+      "fps": 74,
+      "vram": 12,
+      "minW": 750,
+      "mm": 282,
+      "plug": "16pin"
+    },
+    {
+      "id": "5070ti",
+      "type": "그래픽카드",
+      "name": "GIGABYTE RTX 5070 Ti WINDFORCE OC SFF 16GB 피씨디렉트",
+      "info": "16GB GDDR7 · 12V-2x6",
+      "code": 76510754,
+      "price": 2151000,
+      "fps": 92,
+      "vram": 16,
+      "minW": 750,
+      "mm": 304,
+      "plug": "16pin"
+    },
+    {
+      "id": "ssd500",
+      "type": "SSD",
+      "name": "WD Blue SN5000 500GB",
+      "info": "M.2 2280 · NVMe PCIe 4.0",
+      "code": 62176226,
+      "price": 254130,
+      "tb": 0.5
+    },
+    {
+      "id": "ssd1",
+      "type": "SSD",
+      "name": "WD Blue SN5000 1TB",
+      "info": "M.2 2280 · NVMe PCIe 4.0",
+      "code": 62176211,
+      "price": 263100,
+      "tb": 1
+    },
+    {
+      "id": "ps600",
+      "type": "파워",
+      "name": "마이크로닉스 Classic II 풀체인지 600W 브론즈",
+      "info": "600W · ATX 3.1 · 80 PLUS Bronze",
+      "code": 49642652,
+      "price": 65000,
+      "w": 600,
+      "plugs": [
+        "8pin"
+      ]
+    },
+    {
+      "id": "ps750",
+      "type": "파워",
+      "name": "마이크로닉스 Classic II 풀체인지 750W 스탠다드",
+      "info": "750W · ATX 3.1 · 12V-2x6",
+      "code": 72979838,
+      "price": 81890,
+      "w": 750,
+      "plugs": [
+        "8pin",
+        "16pin"
+      ]
+    },
+    {
+      "id": "ps850",
+      "type": "파워",
+      "name": "마이크로닉스 Classic II 850W 실버 모듈러",
+      "info": "850W · ATX 3.1 · 12V-2x6",
+      "code": 88232459,
+      "price": 114900,
+      "w": 850,
+      "plugs": [
+        "8pin",
+        "16pin"
+      ]
+    },
+    {
+      "id": "dk200",
+      "type": "케이스",
+      "name": "darkFlash DK200 RGB 강화유리 블랙",
+      "info": "미들타워 · GPU 최대 320mm · 쿨러 최대 160mm",
+      "code": 13381619,
+      "price": 42440,
+      "forms": [
+        "mATX"
+      ],
+      "gpuMm": 320,
+      "coolerMm": 160
+    },
+    {
+      "id": "ds900",
+      "type": "케이스",
+      "name": "darkFlash DS900 ARGB 강화유리 블랙",
+      "info": "미들타워 · GPU 최대 425mm · 쿨러 최대 170mm",
+      "code": 32861099,
+      "price": 63000,
+      "forms": [
+        "mATX"
+      ],
+      "gpuMm": 425,
+      "coolerMm": 170
+    },
+    {
+      "id": "pa120",
+      "type": "쿨러",
+      "name": "Thermalright Peerless Assassin 120 SE",
+      "info": "AM4/AM5 · 듀얼타워 · 높이 155mm",
+      "code": 15969608,
+      "price": 35720,
+      "sockets": [
+        "AM4",
+        "AM5"
+      ],
+      "mm": 155
+    },
+    {
+      "id": "9060xt",
+      "type": "그래픽카드",
+      "name": "SAPPHIRE RX 9060 XT PULSE OC 16GB",
+      "info": "16GB GDDR6 · PCIe 8핀",
+      "code": 91909571,
+      "price": 816590,
+      "fps": 48.6,
+      "vram": 16,
+      "minW": 450,
+      "mm": 240,
+      "plug": "8pin"
+    },
+    {
+      "id": "ssd2",
+      "type": "SSD",
+      "name": "삼성 990 PRO 2TB",
+      "info": "M.2 2280 · PCIe 4.0 · 최대 순차 읽기 7,450MB/s",
+      "code": 18297722,
+      "price": 771300,
+      "tb": 2
+    }
+  ]
+}
