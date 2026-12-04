@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-12-05",
   "parts": [
     {
@@ -50,6 +50,56 @@
       "igpu": 2
     },
     {
+      "id": "5500gt",
+      "type": "CPU",
+      "name": "AMD Ryzen 5 5500GT 멀티팩",
+      "info": "AM4 · 6코어 12스레드 · Radeon 내장 그래픽",
+      "code": 54218171,
+      "price": 204000,
+      "socket": "AM4",
+      "cpuScore": 6905,
+      "stock": true,
+      "igpu": 3,
+      "gamingWeight": 4.8
+    },
+    {
+      "id": "8600g",
+      "type": "CPU",
+      "name": "AMD Ryzen 5 8600G 멀티팩",
+      "info": "AM5 · 6코어 12스레드 · Radeon 760M 내장 그래픽",
+      "code": 60170204,
+      "price": 263580,
+      "socket": "AM5",
+      "cpuScore": 13513,
+      "stock": true,
+      "igpu": 12,
+      "gamingWeight": 8.5
+    },
+    {
+      "id": "9600x",
+      "type": "CPU",
+      "name": "AMD Ryzen 5 9600X 멀티팩",
+      "info": "AM5 · 6코어 12스레드 · Zen 5",
+      "code": 62794079,
+      "price": 256880,
+      "socket": "AM5",
+      "cpuScore": 16998,
+      "igpu": 2,
+      "gamingWeight": 12.5
+    },
+    {
+      "id": "7500x3d",
+      "type": "CPU",
+      "name": "AMD Ryzen 5 7500X3D 멀티팩",
+      "info": "AM5 · 6코어 12스레드 · 3D V-Cache",
+      "code": 104223188,
+      "price": 308170,
+      "socket": "AM5",
+      "cpuScore": 13097,
+      "igpu": 2,
+      "gamingWeight": 14
+    },
+    {
       "id": "a520",
       "type": "메인보드",
       "name": "MSI A520M-A PRO",
@@ -74,15 +124,52 @@
       "slots": 2
     },
     {
-      "id": "d4",
-      "type": "메모리",
-      "name": "삼성 DDR4-3200 8GB",
-      "info": "DDR4 · 2개 · 총 16GB",
-      "code": 11541857,
-      "price": 80260,
+      "id": "prime-a520m",
+      "type": "메인보드",
+      "name": "ASUS PRIME A520M-K 대원씨티에스",
+      "info": "AM4 · DDR4 2슬롯 · M-ATX · M.2 1개",
+      "code": 12069566,
+      "price": 54520,
+      "socket": "AM4",
       "ddr": 4,
-      "qty": 2,
-      "gb": 16
+      "form": "mATX",
+      "slots": 2
+    },
+    {
+      "id": "b550m-vdh",
+      "type": "메인보드",
+      "name": "MSI B550M PRO-VDH WIFI",
+      "info": "AM4 · DDR4 4슬롯 · M-ATX · Wi-Fi · M.2 2개",
+      "code": 18036947,
+      "price": 171000,
+      "socket": "AM4",
+      "ddr": 4,
+      "form": "mATX",
+      "slots": 4
+    },
+    {
+      "id": "b650m-a-wifi",
+      "type": "메인보드",
+      "name": "MSI PRO B650M-A WIFI",
+      "info": "AM5 · DDR5 4슬롯 · M-ATX · Wi-Fi · M.2 2개",
+      "code": 17971184,
+      "price": 160650,
+      "socket": "AM5",
+      "ddr": 5,
+      "form": "mATX",
+      "slots": 4
+    },
+    {
+      "id": "b850m-rs",
+      "type": "메인보드",
+      "name": "ASRock B850M Pro RS 에즈윈",
+      "info": "AM5 · DDR5 4슬롯 · M-ATX · PCIe 5.0 x16 · M.2 3개",
+      "code": 73952729,
+      "price": 198560,
+      "socket": "AM5",
+      "ddr": 5,
+      "form": "mATX",
+      "slots": 4
     },
     {
       "id": "d5",
@@ -107,13 +194,57 @@
       "gb": 32
     },
     {
+      "id": "elite-d4-8",
+      "type": "메모리",
+      "name": "TeamGroup DDR4-3200 Elite 서린 8GB",
+      "info": "DDR4-3200 CL22 · 2개 · 총 16GB",
+      "code": 14907443,
+      "price": 100990,
+      "ddr": 4,
+      "qty": 2,
+      "gb": 16
+    },
+    {
+      "id": "elite-d4-16",
+      "type": "메모리",
+      "name": "TeamGroup DDR4-3200 Elite 서린 16GB",
+      "info": "DDR4-3200 CL22 · 2개 · 총 32GB",
+      "code": 14907467,
+      "price": 179980,
+      "ddr": 4,
+      "qty": 2,
+      "gb": 32
+    },
+    {
+      "id": "crucial-d5-16",
+      "type": "메모리",
+      "name": "마이크론 Crucial DDR5-5600 CL46 16GB",
+      "info": "DDR5-5600 CL46 · 2개 · 총 32GB",
+      "code": 18486497,
+      "price": 369960,
+      "ddr": 5,
+      "qty": 2,
+      "gb": 32
+    },
+    {
+      "id": "tcreate-d5-32",
+      "type": "메모리",
+      "name": "TeamGroup T-CREATE DDR5-6000 CL30 EXPERT 서린 32GB 키트",
+      "info": "DDR5-6000 CL30 · 16GB × 2 키트 · EXPO/XMP",
+      "code": 20546438,
+      "price": 898880,
+      "ddr": 5,
+      "qty": 1,
+      "gb": 32
+    },
+    {
       "id": "5060",
       "type": "그래픽카드",
       "name": "GIGABYTE RTX 5060 WINDFORCE OC 8GB 제이씨현",
       "info": "8GB GDDR7 · PCIe 8핀",
       "code": 90892970,
       "price": 694000,
-      "fps": 41.2,
+      "fps": 59.8,
       "vram": 8,
       "minW": 550,
       "mm": 199,
@@ -126,7 +257,7 @@
       "info": "12GB GDDR7 · 12V-2x6",
       "code": 77312477,
       "price": 1379610,
-      "fps": 74,
+      "fps": 96.4,
       "vram": 12,
       "minW": 750,
       "mm": 282,
@@ -139,20 +270,76 @@
       "info": "16GB GDDR7 · 12V-2x6",
       "code": 76510754,
       "price": 2151000,
-      "fps": 92,
+      "fps": 116.8,
       "vram": 16,
       "minW": 750,
       "mm": 304,
       "plug": "16pin"
     },
     {
-      "id": "ssd500",
-      "type": "SSD",
-      "name": "WD Blue SN5000 500GB",
-      "info": "M.2 2280 · NVMe PCIe 4.0",
-      "code": 62176226,
-      "price": 254130,
-      "tb": 0.5
+      "id": "9060xt",
+      "type": "그래픽카드",
+      "name": "SAPPHIRE RX 9060 XT PULSE OC 16GB",
+      "info": "16GB GDDR6 · PCIe 8핀",
+      "code": 91909571,
+      "price": 816590,
+      "fps": 67.3,
+      "vram": 16,
+      "minW": 450,
+      "mm": 240,
+      "plug": "8pin"
+    },
+    {
+      "id": "5050",
+      "type": "그래픽카드",
+      "name": "GIGABYTE RTX 5050 WINDFORCE OC 8GB 제이씨현",
+      "info": "8GB GDDR6 · PCIe 8핀 × 1 · 199mm",
+      "code": 93698855,
+      "price": 626900,
+      "fps": 45.2,
+      "vram": 8,
+      "minW": 550,
+      "mm": 199,
+      "plug": "8pin"
+    },
+    {
+      "id": "9070gre",
+      "type": "그래픽카드",
+      "name": "SAPPHIRE RX 9070 GRE PULSE OC 12GB",
+      "info": "12GB GDDR6 · PCIe 8핀 × 2 · 280mm",
+      "code": 122684820,
+      "price": 948870,
+      "fps": 86.6,
+      "vram": 12,
+      "minW": 650,
+      "mm": 280,
+      "plug": "2x8pin"
+    },
+    {
+      "id": "9070",
+      "type": "그래픽카드",
+      "name": "ASRock RX 9070 Challenger 16GB 대원씨티에스",
+      "info": "16GB GDDR6 · PCIe 8핀 × 2 · 290mm",
+      "code": 78985724,
+      "price": 1100020,
+      "fps": 104,
+      "vram": 16,
+      "minW": 700,
+      "mm": 290,
+      "plug": "2x8pin"
+    },
+    {
+      "id": "9070xt",
+      "type": "그래픽카드",
+      "name": "SAPPHIRE RX 9070 XT PULSE 16GB",
+      "info": "16GB GDDR6 · PCIe 8핀 × 2 · 320mm",
+      "code": 77378039,
+      "price": 1461380,
+      "fps": 116.5,
+      "vram": 16,
+      "minW": 750,
+      "mm": 320,
+      "plug": "2x8pin"
     },
     {
       "id": "ssd1",
@@ -162,6 +349,60 @@
       "code": 62176211,
       "price": 263100,
       "tb": 1
+    },
+    {
+      "id": "ssd2",
+      "type": "SSD",
+      "name": "삼성 990 PRO 2TB",
+      "info": "M.2 2280 · PCIe 4.0 · 최대 순차 읽기 7,450MB/s",
+      "code": 18297722,
+      "price": 771300,
+      "tb": 2
+    },
+    {
+      "id": "legend710-512",
+      "type": "SSD",
+      "name": "ADATA LEGEND 710 512GB",
+      "info": "M.2 2280 · PCIe 3.0 · 순차 읽기 2,400MB/s",
+      "code": 17287529,
+      "price": 148890,
+      "tb": 0.512
+    },
+    {
+      "id": "mp33-512",
+      "type": "SSD",
+      "name": "TeamGroup MP33 512GB 서린",
+      "info": "M.2 2280 · PCIe 3.0 · 순차 읽기 1,700MB/s",
+      "code": 104325029,
+      "price": 159980,
+      "tb": 0.512
+    },
+    {
+      "id": "990evo-1",
+      "type": "SSD",
+      "name": "삼성 990 EVO Plus 1TB",
+      "info": "M.2 2280 · TLC · 순차 읽기 7,150MB/s · 600TBW",
+      "code": 69869543,
+      "price": 322930,
+      "tb": 1
+    },
+    {
+      "id": "p41-1",
+      "type": "SSD",
+      "name": "SK하이닉스 Platinum P41 1TB",
+      "info": "M.2 2280 · TLC · DRAM · 순차 읽기 7,000MB/s · 750TBW",
+      "code": 17001050,
+      "price": 436860,
+      "tb": 1
+    },
+    {
+      "id": "990evo-2",
+      "type": "SSD",
+      "name": "삼성 990 EVO Plus 2TB",
+      "info": "M.2 2280 · TLC · 순차 읽기 7,250MB/s · 1,200TBW",
+      "code": 69869573,
+      "price": 720490,
+      "tb": 2
     },
     {
       "id": "ps600",
@@ -202,6 +443,44 @@
       ]
     },
     {
+      "id": "hyper-k-pro-600",
+      "type": "파워",
+      "name": "FSP HYPER K PRO 600W 브론즈 ATX3.1",
+      "info": "600W · ATX 3.1 · 80 PLUS Bronze",
+      "code": 98229773,
+      "price": 66990,
+      "w": 600,
+      "plugs": [
+        "8pin"
+      ]
+    },
+    {
+      "id": "mag-a650bn",
+      "type": "파워",
+      "name": "MSI MAG A650BN 650W 브론즈",
+      "info": "650W · ATX · 80 PLUS Bronze",
+      "code": 15283025,
+      "price": 75600,
+      "w": 650,
+      "plugs": [
+        "8pin"
+      ]
+    },
+    {
+      "id": "focus-gx850-v4",
+      "type": "파워",
+      "name": "시소닉 NEW FOCUS V4 GX-850 GOLD ATX3.1",
+      "info": "850W · Gold · 풀모듈러 · 12V-2x6 · PCIe 8핀",
+      "code": 67577021,
+      "price": 217060,
+      "w": 850,
+      "plugs": [
+        "8pin",
+        "2x8pin",
+        "16pin"
+      ]
+    },
+    {
       "id": "dk200",
       "type": "케이스",
       "name": "darkFlash DK200 RGB 강화유리 블랙",
@@ -209,9 +488,11 @@
       "code": 13381619,
       "price": 42440,
       "forms": [
-        "mATX"
+        "ATX",
+        "mATX",
+        "ITX"
       ],
-      "gpuMm": 320,
+      "gpuMm": 315,
       "coolerMm": 160
     },
     {
@@ -222,10 +503,57 @@
       "code": 32861099,
       "price": 63000,
       "forms": [
-        "mATX"
+        "ATX",
+        "mATX",
+        "ITX"
       ],
       "gpuMm": 425,
       "coolerMm": 170
+    },
+    {
+      "id": "r260",
+      "type": "케이스",
+      "name": "3RSYS R260 블랙",
+      "info": "ATX 미들타워 · 전면 메시 · 팬 6개 · GPU 320mm · 쿨러 160mm",
+      "code": 19073519,
+      "price": 41310,
+      "forms": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "gpuMm": 315,
+      "coolerMm": 160
+    },
+    {
+      "id": "steady",
+      "type": "케이스",
+      "name": "마이크로닉스 COOLMAX 스테디 블랙",
+      "info": "ATX 미들타워 · 전면 메시 · GPU 355mm · 쿨러 165mm",
+      "code": 48648926,
+      "price": 41490,
+      "forms": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "gpuMm": 355,
+      "coolerMm": 165
+    },
+    {
+      "id": "l600-quiet",
+      "type": "케이스",
+      "name": "3RSYS L600 Quiet 블랙",
+      "info": "ATX 미들타워 · 140mm 팬 4개 · GPU 400mm · 쿨러 180mm",
+      "code": 17409059,
+      "price": 87380,
+      "forms": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "gpuMm": 400,
+      "coolerMm": 180
     },
     {
       "id": "pa120",
@@ -241,26 +569,43 @@
       "mm": 155
     },
     {
-      "id": "9060xt",
-      "type": "그래픽카드",
-      "name": "SAPPHIRE RX 9060 XT PULSE OC 16GB",
-      "info": "16GB GDDR6 · PCIe 8핀",
-      "code": 91909571,
-      "price": 816590,
-      "fps": 48.6,
-      "vram": 16,
-      "minW": 450,
-      "mm": 240,
-      "plug": "8pin"
+      "id": "ps120-se",
+      "type": "쿨러",
+      "name": "Thermalright Phantom Spirit 120 SE",
+      "info": "AM4/AM5 · 듀얼타워 · 높이 154mm",
+      "code": 19240877,
+      "price": 57790,
+      "sockets": [
+        "AM4",
+        "AM5"
+      ],
+      "mm": 154
     },
     {
-      "id": "ssd2",
-      "type": "SSD",
-      "name": "삼성 990 PRO 2TB",
-      "info": "M.2 2280 · PCIe 4.0 · 최대 순차 읽기 7,450MB/s",
-      "code": 18297722,
-      "price": 771300,
-      "tb": 2
+      "id": "ag620",
+      "type": "쿨러",
+      "name": "DEEPCOOL AG620",
+      "info": "AM4/AM5 · 듀얼타워 · 높이 157mm",
+      "code": 17450348,
+      "price": 59580,
+      "sockets": [
+        "AM4",
+        "AM5"
+      ],
+      "mm": 157
+    },
+    {
+      "id": "rc1900n",
+      "type": "쿨러",
+      "name": "3RSYS Socoool RC1900N 솔더링 블랙",
+      "info": "AM4/AM5 · 듀얼타워 · 높이 157mm",
+      "code": 52261076,
+      "price": 76150,
+      "sockets": [
+        "AM4",
+        "AM5"
+      ],
+      "mm": 157
     }
   ]
 }
